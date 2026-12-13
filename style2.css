@@ -1,0 +1,42 @@
+body{
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    background-color: black;
+    color: white;
+}
+header{
+    text-align: center;
+    padding: 18px;
+}
+header h1{
+    color: darkred;
+    font-family: Georgia, serif;
+}
+nav{
+    background-color: white;
+    background-clip: padding-box;
+    text-align: center;
+    padding: 40px;
+    border: 4px dotted darkred;
+}
+nav a{ color: blue; text-decoration: none;}
+nav span{color: darkred; margin: 3px; font-size: 10px;}
+nav a:last-child{color: rgb(173, 38, 168); text-decoration: underline;}
+main{
+    padding: 15px;
+    min-height: 400px;
+}
+main h2{
+    color: darkred;
+    text-align: center;
+    font-family: Grogia, serif;
+    font-size: 30px;
+    margin-bottom: 100px;
+}
+.intro{font-size: 20px; font-style: italic;}
+ol{font-size: 18px; line-height: 1.5;}
+footer{font-size: 18px; padding: 5px 0px;}
